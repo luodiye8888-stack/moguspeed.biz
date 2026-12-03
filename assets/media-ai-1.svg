@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" fill="none">
+  <defs>
+    <linearGradient id="mbg1" x1="0" y1="0" x2="540" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F3FF"/>
+      <stop offset="100%" stop-color="#FAEFFF"/>
+    </linearGradient>
+    <linearGradient id="play1" x1="220" y1="88" x2="320" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B1CE8"/>
+      <stop offset="100%" stop-color="#D938E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="280" rx="22" fill="url(#mbg1)"/>
+  <rect x="74" y="42" width="392" height="196" rx="20" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.16"/>
+  <rect x="96" y="64" width="348" height="122" rx="14" fill="#FAF6FF"/>
+  <circle cx="270" cy="125" r="34" fill="url(#play1)"/>
+  <path d="M261 111 L285 125 L261 139 Z" fill="#FFFFFF"/>
+  <rect x="96" y="202" width="110" height="14" rx="7" fill="#E9DCFF"/>
+  <rect x="96" y="202" width="76" height="14" rx="7" fill="url(#play1)"/>
+  <text x="358" y="214" fill="#6B1CE8" font-family="sans-serif" font-size="12" font-weight="700">4K HDR 无缓冲</text>
+</svg>

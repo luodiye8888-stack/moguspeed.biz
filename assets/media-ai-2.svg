@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" fill="none">
+  <defs>
+    <linearGradient id="mbg2" x1="0" y1="0" x2="540" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4EEFF"/>
+      <stop offset="100%" stop-color="#FDF7FF"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="120" y1="60" x2="420" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B1CE8"/>
+      <stop offset="55%" stop-color="#9E2BEB"/>
+      <stop offset="100%" stop-color="#D938E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="280" rx="22" fill="url(#mbg2)"/>
+  <rect x="64" y="48" width="246" height="68" rx="18" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.16"/>
+  <circle cx="96" cy="82" r="14" fill="url(#aiGrad)"/>
+  <rect x="122" y="70" width="144" height="9" rx="4.5" fill="#1A1526" fill-opacity="0.8"/>
+  <rect x="122" y="88" width="104" height="7" rx="3.5" fill="#6B6280" fill-opacity="0.45"/>
+  <rect x="218" y="138" width="258" height="84" rx="18" fill="#FFFFFF" stroke="#9E2BEB" stroke-opacity="0.22"/>
+  <text x="244" y="171" fill="#6B1CE8" font-family="sans-serif" font-size="13" font-weight="700">纯净原生住宅节点直连</text>
+  <text x="244" y="196" fill="#6B6280" font-family="sans-serif" font-size="12">稳定访问 ChatGPT / Claude / Gemini</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F2FF"/>
+      <stop offset="100%" stop-color="#FCEEFF"/>
+    </linearGradient>
+    <linearGradient id="node3" x1="80" y1="60" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B1CE8"/>
+      <stop offset="100%" stop-color="#D938E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="280" rx="20" fill="url(#bg3)"/>
+  <ellipse cx="240" cy="140" rx="164" ry="82" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1.5"/>
+  <ellipse cx="240" cy="140" rx="112" ry="82" stroke="#9E2BEB" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <line x1="76" y1="140" x2="404" y2="140" stroke="#7C3AED" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="118" cy="112" r="9" fill="url(#node3)"/>
+  <circle cx="240" cy="84" r="11" fill="url(#node3)"/>
+  <circle cx="352" cy="116" r="9" fill="url(#node3)"/>
+  <circle cx="176" cy="184" r="8" fill="#9E2BEB"/>
+  <circle cx="308" cy="186" r="8" fill="#D938E0"/>
+  <path d="M118 112 L240 84 L352 116 L308 186 L176 184 Z" stroke="#6B1CE8" stroke-opacity="0.35" stroke-width="2" fill="#9E2BEB" fill-opacity="0.06"/>
+  <rect x="166" y="122" width="148" height="36" rx="18" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.2"/>
+  <text x="193" y="145" fill="#1A1526" font-family="sans-serif" font-size="12" font-weight="700">全球 38+ 节点集群</text>
+</svg>
